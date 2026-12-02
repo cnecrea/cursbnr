@@ -1,7 +1,7 @@
 {
   "repo": "",
   "prima_colectare": "",
-  "ultima_actualizare": "2026-11-30T18:27:15Z",
+  "ultima_actualizare": "2026-12-02T01:18:49Z",
   "zilnic": {
     "2026-03-01": {
       "clones_total": 0,
@@ -5658,6 +5658,28 @@
       "views_unice": 1
     },
     "2026-11-30": {
+      "stars": 26,
+      "forks": 1,
+      "watchers": 3,
+      "open_issues": 0,
+      "referrers": [
+        {
+          "sursa": "github.com",
+          "vizite": 8,
+          "vizitatori_unici": 7
+        },
+        {
+          "sursa": "hubinteligent.org",
+          "vizite": 2,
+          "vizitatori_unici": 2
+        }
+      ],
+      "clones_total": 10,
+      "clones_unice": 7,
+      "views_total": 0,
+      "views_unice": 0
+    },
+    "2026-12-02": {
       "stars": 26,
       "forks": 1,
       "watchers": 3,
